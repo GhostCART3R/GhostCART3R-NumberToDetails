@@ -1,0 +1,2 @@
+recursive-include ghostcart3r_numbertodetails *.txt *.TXT *.csv *.json
+include README.md LICENSE
